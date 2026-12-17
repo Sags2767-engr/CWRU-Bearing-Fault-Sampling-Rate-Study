@@ -997,7 +997,8 @@ signals_3000_noaa,4,Random_Forest,IR,IR,3
 signals_3000_noaa,4,Random_Forest,IR,OR,0
 signals_3000_noaa,4,Random_Forest,OR,B,0
 signals_3000_noaa,4,Random_Forest,OR,IR,0
-signals_3000_noaa,4,Random_Forest,OR,OR,3signals_3000_noaa,4,XGBoost,B,B,3
+signals_3000_noaa,4,Random_Forest,OR,OR,3
+signals_3000_noaa,4,XGBoost,B,B,3
 signals_3000_noaa,4,XGBoost,B,IR,0
 signals_3000_noaa,4,XGBoost,B,OR,0
 signals_3000_noaa,4,XGBoost,IR,B,0
