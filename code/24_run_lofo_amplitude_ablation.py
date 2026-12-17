@@ -49,16 +49,6 @@ FEATURE_COLUMNS = [
     "crest_factor",
     "skewness",
     "kurtosis",
-    "spectral_centroid",
-    "dominant_frequency",
-    "spectral_bandwidth",
-    "spectral_entropy",
-    "relative_band_power_0_250Hz",
-    "relative_band_power_250_500Hz",
-    "relative_band_power_500_750Hz",
-    "relative_band_power_750_1000Hz",
-    "relative_band_power_1000_1250Hz",
-    "relative_band_power_1250_1500Hz",
 ]
 
 
