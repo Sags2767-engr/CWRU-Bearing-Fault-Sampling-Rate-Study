@@ -17,6 +17,14 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - name: Verify scientific package imports
+        run: |
+          python -c "import numpy, pandas, scipy, sklearn, xgboost; print('numpy', numpy.__version__); print('pandas', pandas.__version__); print('scipy', scipy.__version__); print('scikit-learn', sklearn.__version__); print('xgboost', xgboost.__version__)"
       - name: Compile Python scripts
         run: python -m compileall -q code
       - name: Validate published datasets and results
