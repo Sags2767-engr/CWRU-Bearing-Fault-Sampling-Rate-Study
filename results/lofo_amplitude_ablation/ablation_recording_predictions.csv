@@ -997,7 +997,8 @@ data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\OR\021\@6\236_2.mat,
 data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\OR\021\@6\237_3.mat,OR,3,0.30920000000000003,0.5035999999999999,0.18719999999999998,IR,3,21,signals_3000_noaa,Random_Forest
 data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\B\021\222_0.mat,B,0,0.9923626184463501,0.0035961747635155916,0.004041291307657957,B,3,21,signals_3000_noaa,XGBoost
 data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\B\021\223_1.mat,B,1,0.9875731468200684,0.00399007648229599,0.008436744101345539,B,3,21,signals_3000_noaa,XGBoost
-data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\B\021\224_2.mat,B,2,0.9620887637138367,0.00945130456238985,0.028459947556257248,B,3,21,signals_3000_noaa,XGBoostdata\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\B\021\225_3.mat,B,3,0.9616531133651733,0.01632120832800865,0.02202565036714077,B,3,21,signals_3000_noaa,XGBoost
+data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\B\021\224_2.mat,B,2,0.9620887637138367,0.00945130456238985,0.028459947556257248,B,3,21,signals_3000_noaa,XGBoost
+data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\B\021\225_3.mat,B,3,0.9616531133651733,0.01632120832800865,0.02202565036714077,B,3,21,signals_3000_noaa,XGBoost
 data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\IR\021\209_0.mat,IR,0,0.9303709864616394,0.007528035435825586,0.06210092455148697,B,3,21,signals_3000_noaa,XGBoost
 data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\IR\021\210_1.mat,IR,1,0.9630554914474487,0.0079053845256567,0.02903912030160427,B,3,21,signals_3000_noaa,XGBoost
 data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\IR\021\211_2.mat,IR,2,0.9815105199813843,0.007640050258487463,0.010849391110241413,B,3,21,signals_3000_noaa,XGBoost
