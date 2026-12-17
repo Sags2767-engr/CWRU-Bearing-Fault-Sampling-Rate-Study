@@ -26,34 +26,37 @@ Place the extracted dataset under `data/raw/CWRU-dataset-main/`. The raw dataset
 ## 4. Repository structure
 
 ```text
-Bearing_Fault_Research/
-├── backup_original_before_feature_correction/
-│   ├── features/
-│   └── results/
+CWRU-Bearing-Fault-Sampling-Rate-Study/
+├── .github/
+│   └── workflows/
+│       └── validate.yml
 ├── code/
-│   ├── 01_inspect_dataset.py
 │   ├── 02_build_selected_manifest.py
 │   ├── 03_prepare_signals.py
-│   ├── ...
 │   ├── 18_extract_corrected_features.py
 │   ├── 19_build_corrected_three_class_dataset.py
 │   ├── 20_run_corrected_three_class_models.py
 │   ├── 21_run_time_domain_ablation.py
 │   ├── 22_build_lofo_assignments.py
 │   ├── 23_run_corrected_three_class_lofo_models.py
-│   └── 24_run_lofo_amplitude_ablation.py
+│   ├── 24_run_lofo_amplitude_ablation.py
+│   └── 25_validate_repository.py
 ├── data/
-│   ├── raw/
 │   └── processed/
+│       └── features_corrected_1hz/
+│           └── three_class/
 ├── documentation/
-│   └── 18_extract_corrected_features_audited.py
-├── manuscript/
+│   ├── EXPERIMENT_PROTOCOL.md
+│   └── REPRODUCIBILITY_AUDIT.md
 ├── results/
+│   ├── corrected_three_class_1hz/
+│   ├── corrected_three_class_lofo/
+│   └── lofo_amplitude_ablation/
 ├── requirements.txt
-└── project_file_inventory.csv
+└── README.md
 ```
 
-The nested `code/code/` directory contains an alternative manifest-generation script and a MATLAB inspection utility. They are not part of the documented main execution path. The `backup_original_before_feature_correction/` directory preserves earlier feature datasets and results; it is a historical snapshot, not the source of the corrected primary results.
+The raw CWRU recordings are intentionally not committed. The processed feature dataset, fold assignments and selected experiment outputs are included. The repository structure above reflects the files currently tracked on the `main` branch.
 
 ## 5. Software environment
 
@@ -79,7 +82,13 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-These are setup instructions; a clean installation has not yet been independently verified.
+A clean dependency installation is now checked automatically by GitHub Actions on Python 3.12. The workflow installs `requirements.txt`, checks package consistency and imports the main scientific libraries. This verifies dependency installation, not a full end-to-end model rerun.
+
+## 5.1 Automated repository checks
+
+Every push to `main` and pull request runs [the repository validation workflow](https://github.com/Sags2767-engr/CWRU-Bearing-Fault-Sampling-Rate-Study/actions/workflows/validate.yml). It installs the pinned dependencies, checks the scientific-library imports, compiles the Python scripts, and validates the published feature dataset, fold assignments, prediction files, confusion matrices and macro-F1 summaries.
+
+The workflow validates the checked-in data and results. It does not download the raw CWRU recordings or retrain the models. A full clean-clone, end-to-end reproduction still requires obtaining the raw dataset and executing the documented pipeline.
 
 ## 6. Signal preparation
 
