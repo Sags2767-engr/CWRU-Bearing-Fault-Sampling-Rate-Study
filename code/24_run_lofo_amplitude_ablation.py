@@ -223,7 +223,7 @@ def main():
             fail(f"Fold {fold_no}: incorrect test class counts: {counts}")
 
         held_groups = set(test_meta["group"].astype(str)) if "group" in test_meta.columns else set()
-        declared_groups = set(test_meta["held_out_group"].astype(str)
+        declared_groups = set(test_meta["held_out_group"].astype(str))
 
         if len(declared_groups) != 1:
             fail(f"Fold {fold_no}: inconsistent held-out group.")
