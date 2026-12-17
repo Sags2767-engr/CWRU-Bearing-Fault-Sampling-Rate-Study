@@ -997,7 +997,8 @@ data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\IR\014\172_3.mat,IR,
 data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\IR\021\212_3.mat,IR,3,4,0.0152,0.9632,0.0216,IR,0.9632,signals_3000_noaa,Random_Forest,3
 data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\OR\007\@6\133@6_3.mat,OR,3,4,0.0,0.0164,0.9836,OR,0.9836,signals_3000_noaa,Random_Forest,3
 data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\OR\014\200@6_3.mat,OR,3,4,0.33680000000000004,0.0004,0.6628000000000001,OR,0.6628000000000001,signals_3000_noaa,Random_Forest,3
-data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\OR\021\@6\237_3.mat,OR,3,4,0.0156,0.314,0.6704000000000001,OR,0.6704000000000001,signals_3000_noaa,Random_Forest,3data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\B\007\121_3.mat,B,3,4,0.9796463251113892,0.014211511239409447,0.006142177619040012,B,0.9796463251113892,signals_3000_noaa,XGBoost,3
+data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\OR\021\@6\237_3.mat,OR,3,4,0.0156,0.314,0.6704000000000001,OR,0.6704000000000001,signals_3000_noaa,Random_Forest,3
+data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\B\007\121_3.mat,B,3,4,0.9796463251113892,0.014211511239409447,0.006142177619040012,B,0.9796463251113892,signals_3000_noaa,XGBoost,3
 data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\B\014\188_3.mat,B,3,4,0.7980424165725708,0.19841070473194122,0.003546839114278555,B,0.7980424165725708,signals_3000_noaa,XGBoost,3
 data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\B\021\225_3.mat,B,3,4,0.9884708523750305,0.0032165527809411287,0.008312632329761982,B,0.9884708523750305,signals_3000_noaa,XGBoost,3
 data\raw\CWRU-dataset-main\12k_Drive_End_Bearing_Fault_Data\IR\007\108_3.mat,IR,3,4,0.013200287707149982,0.9706562161445618,0.016143521293997765,IR,0.9706562161445618,signals_3000_noaa,XGBoost,3
